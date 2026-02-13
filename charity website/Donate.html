@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Donate</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+     <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+       * {
+  box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+   }
+
+body {
+  margin: 0;
+  /* background: #f6f8fb; */
+}
+
+/* NAVBAR */
+.navbar {
+  background: white;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  object-fit: cover;
+}
+
+
+/* MENU */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #121217;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.donate-new {
+  background: #1f3a8a;
+  color: white;
+  padding: 10px 32px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* ================= MAIN CONTENT ================= */
+.main-container{
+  max-width:1200px;
+  margin:60px auto;
+  padding:0 40px;
+}
+
+h1{
+  font-size:30px;
+  margin-bottom:10px;
+}
+
+.desc{
+  color:#6b7280;
+  margin-bottom:40px;
+  line-height:1.6;
+  font-size: 20px;
+}
+
+.section-title{
+  font-size:25px;
+  font-weight:600;
+  margin-bottom:15px;
+}
+
+.input-group{
+  max-width:650px;
+  margin-bottom:40px;
+}
+
+.input-group input{
+  width:100%;
+  padding:14px;
+  margin-bottom:15px;
+  border-radius:8px;
+  border:1px solid #e5e7eb;
+  box-shadow:0 16px 10px rgba(23, 23, 23, 0.05);
+}
+
+/* ================= DONATION SECTION ================= */
+.donation-section{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+}
+
+/* LEFT SIDE */
+.left-section h2{
+  font-size:22px;
+  margin-bottom:30px;
+}
+
+.amount-buttons{
+  display:grid;
+  grid-template-columns:repeat(2,130px);
+  gap:20px;
+  margin-bottom:30px;
+}
+
+.amount-buttons button{
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#e5e7eb;
+  cursor:pointer;
+  font-weight:600;
+  box-shadow:0 6px 12px rgba(0,0,0,0.12);
+  transition:0.3s;
+}
+
+.amount-buttons button:hover{
+  background:#2f4a8a;
+  color:#fff;
+}
+
+/* ================= CUSTOM DROPDOWN ================= */
+.custom-dropdown{
+  width:420px;
+  position:relative;
+}
+
+.dropdown-header{
+  background:#fff;
+  padding:16px 18px;
+  border-radius:14px;
+  box-shadow:0 6px 12px rgba(0,0,0,0.12);
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+}
+
+.dropdown-icons{
+  display:flex;
+  flex-direction:column;
+  font-size:12px;
+  color:#6b7280;
+}
+
+.dropdown-options{
+  display:none;
+  margin-top:12px;
+}
+
+.option{
+  background:#fff;
+  padding:16px 18px;
+  border-radius:14px;
+  margin-bottom:12px;
+  box-shadow:0 6px 12px rgba(0,0,0,0.12);
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.option:hover{
+  background:#f3f4f6;
+}
+
+/* RIGHT SIDE */
+.right-section{
+  margin-top:200px;
+  text-align:center;
+}
+
+.donate-btn{
+  background:#2f4a8a;
+  color:#fff;
+  padding:14px 35px;
+  border:none;
+  border-radius:10px;
+  font-size:20px;
+  font-weight:700;
+  cursor:pointer;
+  box-shadow:0 8px 18px rgba(0,0,0,0.25);
+  transition:0.3s;
+}
+
+.donate-btn:hover{
+  background:#243a6b;
+}
+
+.note{
+  margin-top:15px;
+  color:#6b7280;
+  font-size: 18px;
+}
+/* ================= FOOTER ================= */
+   /* footer */
+  footer {
+            background-color:#DBDEE3;
+            padding: 70px 0;
+            text-align: center;
+            margin-top: 200px;
+        }
+
+        /* Top Links */
+        .footer-links {
+            display: flex;
+            justify-content: space-around;
+            width: 1200px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+            color: #5f6c7b;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #5f6c7b;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #000;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 25px;
+            margin-left: 70px;
+        }
+
+        .social-icons a {
+            width: 35px;
+            height: 35px;
+            /* border: 1px solid #5f6c7b; */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5f6c7b;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: #5f6c7b;
+            color: #fff;
+        }
+
+        /* Copyright */
+        .copyright {
+            font-size: 18px;
+            color: #5f6c7b;
+             margin-left: 100px;
+        }
+        .logo{
+          text-decoration: none;
+        }
+        /* =====================================
+   RESPONSIVE DESIGN - DONATE PAGE
+===================================== */
+
+/* ----------- Tablets (1024px) ----------- */
+@media (max-width: 1024px) {
+
+  .main-container {
+    padding: 0 30px;
+  }
+
+  .donation-section {
+    gap: 40px;
+  }
+
+  .right-section {
+    margin-top: 100px;
+  }
+
+  .custom-dropdown {
+    width: 100%;
+  }
+
+  .footer-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+
+/* ----------- Mobile (768px) ----------- */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+
+  .donate-new {
+    font-size: 16px;
+    padding: 8px 20px;
+  }
+
+  /* MAIN */
+  .main-container {
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .desc {
+    font-size: 16px;
+  }
+
+  .section-title {
+    font-size: 20px;
+  }
+
+  .input-group input {
+    padding: 12px;
+  }
+
+  /* STACK DONATION SECTION */
+  .donation-section {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  .left-section h2 {
+    font-size: 18px;
+  }
+
+  .amount-buttons {
+    grid-template-columns: repeat(2, 1fr);
+    width: 100%;
+  }
+
+  .amount-buttons button {
+    width: 100%;
+  }
+
+  .custom-dropdown {
+    width: 100%;
+  }
+
+  /* FIX RIGHT SECTION */
+  .right-section {
+    margin-top: 0;
+    text-align: center;
+  }
+
+  .donate-btn {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .note {
+    font-size: 14px;
+  }
+
+  /* FOOTER */
+  .footer-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .social-icons {
+    margin-left: 0;
+  }
+
+  .copyright {
+    margin-left: 0;
+  }
+}
+
+
+/* ----------- Small Mobile (480px) ----------- */
+@media (max-width: 480px) {
+
+  .logo span {
+    font-size: 16px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .desc {
+    font-size: 14px;
+  }
+
+  .amount-buttons {
+    grid-template-columns: 1fr;
+  }
+
+  .amount-buttons button {
+    font-size: 14px;
+  }
+
+  .donate-btn {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+}
+
+
+</style>
+</head>
+
+<body>
+
+<header class="navbar">
+  <!-- LOGO -->
+  <!-- LOGO -->
+<a href="main.html" class="logo">
+  <img src="Vector - 0 (2).png" alt="HopeHands Logo" class="logo-img">
+  <span>HopeHands Foundation</span>
+</a>
+
+
+
+  <!-- MENU -->
+  <nav class="menu">
+    <a href="main.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="causes.html">Causes</a>
+    <a href="Donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+    <a href="Donate.html"><button class="donate-new">Donate Now</button></a>
+  </nav>
+</header>
+
+
+<div class="main-container">
+
+  <h1>Make a Difference Today</h1><br>
+  <p class="desc">
+    Your generous donation will help us continue our mission to support communities in need.Choose an Amount below  or enter a custom Amount to make a secure donation.
+  </p>
+
+  <div class="section-title">Donor Information</div>
+  <div class="input-group">
+    <input type="text" placeholder="Name">
+    <input type="email" placeholder="Email">
+    <input type="text" placeholder="Address">
+  </div>
+
+  <div class="donation-section">
+
+    <div class="left-section">
+      <h2>Select Donation Amount</h2>
+
+      <div class="amount-buttons">
+        <button>₹500</button>
+        <button>₹1000</button>
+        <button>₹2000</button>
+        <button>Custom</button>
+      </div>
+
+      <!-- CUSTOM DROPDOWN -->
+      <div class="custom-dropdown">
+
+        <div class="dropdown-header" onclick="toggleDropdown()">
+          <span id="selected-option">Select a Cause</span>
+          <div class="dropdown-icons">
+            <i class="fa-solid fa-chevron-up"></i>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </div>
+
+        <div class="dropdown-options" id="dropdown-options">
+          <div class="option" onclick="selectOption(this)">Healthcare for children</div>
+          <div class="option" onclick="selectOption(this)">Education for All</div>
+          <div class="option" onclick="selectOption(this)">Poverty Relief</div>
+          <div class="option" onclick="selectOption(this)">Environmental regrowth</div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="right-section">
+      <a href="thankyou.html"><button class="donate-btn">Donate Securely</button></a>
+      <p class="note">
+        Your donation is safe with us. We use secure payment processing.
+      </p>
+    </div>
+
+  </div>
+
+</div>
+<footer>
+
+    <!-- Navigation Links -->
+    <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © 2024 HopeHands Foundation. All rights reserved.
+    </div>
+
+</footer>
+
+
+<script>
+function toggleDropdown(){
+  const dropdown = document.getElementById("dropdown-options");
+  dropdown.style.display =
+    dropdown.style.display === "block" ? "none" : "block";
+}
+
+function selectOption(element){
+  document.getElementById("selected-option").innerText = element.innerText;
+  document.getElementById("dropdown-options").style.display = "none";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us | HopeHands Foundation</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+     <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+       * {
+  box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+   }
+
+body {
+  margin: 0;
+  /* background: #f6f8fb; */
+}
+
+/* NAVBAR */
+.navbar {
+  background: white;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  object-fit: cover;
+}
+
+
+/* MENU */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #121217;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.donate-new {
+  background: #1f3a8a;
+  color: white;
+  padding: 10px 32px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 20px;
+}
+/* About */
+.about {
+    padding: 60px 80px;
+    text-align: center;
+}
+
+.about h1 {
+    margin-bottom: 10px;
+    margin-left: 60px;
+}
+
+.about h3 {
+    margin-bottom: 20px;
+    color: #555;
+    margin-left: 60px;
+    font-size: 20px;
+}
+
+.about-text {
+    width: 1100px;
+    margin: auto;
+    line-height: 1.7;
+    color: #555;
+    font-size: 20px;
+}
+
+/* Illustration */
+.about-illustration {
+    margin-top: 50px;
+    position: relative;
+}
+
+.about-illustration img {
+    width: 115%;
+    height: 800px;
+    margin-left: -70px;
+    object-fit: cover;
+}
+
+.quote {
+    position: absolute;
+    bottom: 20%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 18px;
+    color: #6b7280;
+}
+
+/* Vision */
+.vision {
+    padding: 60px 80px;
+    background: #f9fafb;
+    text-align: center;
+}
+
+.vision p {
+    width: 1150px;
+    margin: auto;
+    line-height: 1.7;
+    color: #555;
+    font-size: 20px;
+    margin-left: -10px;
+}
+
+/* Values */
+/* VALUES */
+.values-section {
+  padding: 80px 60px;
+  text-align: center;
+  margin-top: -76px;
+}
+
+.values-section h2 {
+  font-size: 28px;
+  margin-bottom: 50px;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 40px;
+}
+
+.value-card {
+  background: #ffffff;
+  border-radius: 12px;
+  padding:10px;
+  text-align: left;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.value-card .icon {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.value-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.value-card p {
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* TEAM */
+.team-section {
+  padding: 80px 60px;
+  text-align: center;
+  margin-top:-70px
+}
+
+.team-section h2 {
+  font-size: 28px;
+  margin-bottom: 60px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 60px;
+}
+
+.team-card img {
+  width: 191px;
+  height: 191px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.team-card h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  
+}
+
+.team-card p {
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+  text-shadow: 2px 2px 5px gray;
+}
+/* footer */
+  footer {
+            background-color:#DBDEE3;
+            padding: 70px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        /* Top Links */
+        .footer-links {
+            display: flex;
+            justify-content: space-around;
+            width: 1200px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+            color: #5f6c7b;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #5f6c7b;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #000;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 25px;
+            margin-left: 70px;
+        }
+
+        .social-icons a {
+            width: 35px;
+            height: 35px;
+            /* border: 1px solid #5f6c7b; */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5f6c7b;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: #5f6c7b;
+            color: #fff;
+        }
+
+        /* Copyright */
+        .copyright {
+            font-size: 18px;
+            color: #5f6c7b;
+             margin-left: 100px;
+        }
+        .logo{
+          text-decoration: none;
+        }
+        /* =====================================
+   RESPONSIVE DESIGN - ABOUT PAGE
+===================================== */
+
+/* ----------- Tablets (1024px) ----------- */
+@media (max-width: 1024px) {
+
+  .navbar {
+    padding: 14px 20px;
+  }
+
+  .menu {
+    gap: 15px;
+  }
+
+  .about {
+    padding: 40px 40px;
+  }
+
+  .about-text,
+  .vision p {
+    width: 100%;
+    font-size: 18px;
+  }
+
+  .about-illustration img {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .footer-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+}
+
+
+/* ----------- Mobile (768px) ----------- */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+
+  .donate-new {
+    font-size: 16px;
+    padding: 8px 20px;
+  }
+
+  /* ABOUT SECTION */
+  .about {
+    padding: 30px 20px;
+  }
+
+  .about h1,
+  .about h3 {
+    margin-left: 0;
+  }
+
+  .about-text {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  /* IMAGE */
+  .about-illustration img {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .quote {
+    position: static;
+    transform: none;
+    margin-top: 15px;
+  }
+
+  /* VISION */
+  .vision {
+    padding: 40px 20px;
+  }
+
+  .vision p {
+    width: 100%;
+    margin-left: 0;
+    font-size: 16px;
+  }
+
+  /* VALUES */
+  .values-section {
+    padding: 40px 20px;
+  }
+
+  .values-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  /* TEAM */
+  .team-section {
+    padding: 40px 20px;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .team-card img {
+    width: 150px;
+    height: 150px;
+  }
+
+  /* FOOTER */
+  .footer-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .social-icons {
+    margin-left: 0;
+  }
+
+  .copyright {
+    margin-left: 0;
+  }
+}
+
+
+/* ----------- Small Mobile (480px) ----------- */
+@media (max-width: 480px) {
+
+  .logo span {
+    font-size: 16px;
+  }
+
+  .about h1 {
+    font-size: 24px;
+  }
+
+  .about h3 {
+    font-size: 18px;
+  }
+
+  .about-text,
+  .vision p {
+    font-size: 14px;
+  }
+
+}
+
+
+    </style>
+</head>
+<body>
+
+<header class="navbar">
+  <!-- LOGO -->
+  <!-- LOGO -->
+<a href="main.html" class="logo">
+  <img src="Vector - 0 (2).png" alt="HopeHands Logo" class="logo-img">
+  <span>HopeHands Foundation</span>
+</a>
+
+
+
+  <!-- MENU -->
+  <nav class="menu">
+    <a href="main.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="causes.html">Causes</a>
+    <a href="Donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+    <a href="Donate.html"><button class="donate-new">Donate Now</button></a>
+  </nav>
+</header>
+
+
+<!-- About Section -->
+<section class="about">
+    <h1>About Us</h1>
+    <h3>Our Story</h3>
+
+    <p class="about-text">
+        HopeHands Foundation was established in 2019 by Sarah Johnson and David Lee,
+        two individuals driven by a shared vision of creating a world where every
+        person has access to basic necessities and opportunities for a better life.
+        Their journey began with a small community project, addressing immediate needs
+        such as food and shelter for underprivileged families. Over the years, their
+        dedication and the support of countless volunteers and donors have transformed
+        HopeHands into a leading organization, impacting thousands of lives across
+        various communities.
+    </p>
+
+    <!-- Illustration Section -->
+    <div class="about-illustration">
+        <img src="about us image.png" alt="Team Illustration">
+        <div class="quote">
+            <!-- <p>
+                Dream renewal<br>
+                As trust hearty<br>
+                moves on safely<br>
+                north work
+            </p> -->
+        </div>
+    </div>
+</section>
+
+<!-- Vision & Mission -->
+<section class="vision">
+    <h2>Vision & Mission</h2>
+    <p>
+        Our vision is to build a world where every individual has the opportunity to
+        thrive, free from poverty and injustice. We strive to empower communities,
+        ensuring access to essential resources and fostering sustainable development.
+        Our mission is to mobilize resources, engage volunteers, and collaborate with
+        partners to deliver impactful programs that address the root causes of poverty
+        and inequality. We are committed to transparency, accountability, and the
+        ethical use of all resources entrusted to us.
+    </p>
+</section>
+
+<section class="values-section">
+  <h2>Our Values</h2>
+
+  <div class="values-grid">
+    <div class="value-card">
+      <div class="icon">🤍</div>
+      <h3>Compassion</h3>
+      <p>
+        We approach our work with empathy and understanding, recognizing the
+        inherent dignity of every person.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon">👥</div>
+      <h3>Collaboration</h3>
+      <p>
+        We believe in the power of partnerships and collective action to achieve
+        lasting change.
+      </p>
+    </div>
+
+    <div class="value-card">
+      <div class="icon">🛡️</div>
+      <h3>Integrity</h3>
+      <p>
+        We uphold the highest standards of honesty and ethical conduct in all
+        our endeavors.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="team-section">
+  <h2>Our Team</h2>
+
+  <div class="team-grid">
+    <div class="team-card">
+      <img src="logo 1.png" alt="Sarah Johnson">
+      <h4>Sarah Johnson</h4>
+      <p>Co-Founder & Executive<br>Director</p>
+    </div>
+
+    <div class="team-card">
+      <img src="logo 2.png" alt="David Lee">
+      <h4>David Lee</h4>
+      <p>Co-Founder & Program<br>Director</p>
+    </div>
+
+    <div class="team-card">
+      <img src="logo 3.png" alt="Emily Carter">
+      <h4>Emily Carter</h4>
+      <p>Volunteer Coordinator</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+
+    <!-- Navigation Links -->
+    <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © 2024 HopeHands Foundation. All rights reserved.
+    </div>
+
+</footer>
+
+</body>
+</html>

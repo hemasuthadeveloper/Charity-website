@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HopeHands Foundation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter&display=swap" rel="stylesheet">
+     <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <style>
+       * {
+  box-sizing: border-box;
+   font-family: 'Inter', sans-serif;
+   }
+
+body {
+  margin: 0;
+  /* background: #f6f8fb; */
+}
+
+/* NAVBAR */
+.navbar {
+  background: white;
+  padding: 14px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* LOGO */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.logo-img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  object-fit: cover;
+}
+
+
+/* MENU */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #121217;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+/* BUTTON */
+.donate-new {
+  background: #1f3a8a;
+  color: white;
+  padding: 10px 32px;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 20px;
+}
+/* ================= HERO SECTION ================= */
+.hero{
+    margin:30px 60px;
+    position:relative;
+    border-radius:12px;
+    overflow:hidden;
+}
+
+.hero img{
+    width:100%;
+    height:620px;
+    object-fit:cover;
+    filter:brightness(75%);
+}
+
+.hero-content{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    color:white;
+}
+
+.hero-content h1{
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:10px;
+}
+
+.hero-content p{
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.join-btn{
+    background:#1e3a8a;
+    padding:10px 20px;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-weight:600;
+}
+
+/* ================= INTRO SECTION ================= */
+.intro{
+    margin:40px 60px;
+}
+
+.intro h2{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+.intro p{
+    color:#555;
+    font-size:14px;
+    line-height:1.6;
+}
+
+/* ================= IMAGE SECTION ================= */
+.volunteer-img{
+    margin:30px 60px;
+}
+
+.volunteer-img img{
+    width:100%;
+    border-radius:12px;
+}
+/* ================= WAYS YOU CAN HELP ================= */
+.help-section{
+    margin:50px 60px;
+}
+
+.help-section h2{
+    font-size:22px;
+    margin-bottom:20px;
+}
+
+.help-cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.help-card{
+    flex:1;
+    min-width:180px;
+    padding:18px;
+    border-radius:10px;
+    font-weight:600;
+    background:#fff;
+    box-shadow:0 3px 8px rgba(0,0,0,0.08);
+    border:2px solid transparent;
+}
+
+/* Different border colors */
+.card1{ border-color:#3b82f6; color:#1e40af; }
+.card2{ border-color:#22c55e; color:#15803d; }
+.card3{ border-color:#f59e0b; color:#b45309; }
+.card4{ border-color:#d946ef; color:#a21caf; }
+.card5{ border-color:#0ea5e9; color:#0369a1; }
+
+/* ================= FORM SECTION ================= */
+.form-section{
+    margin:50px 60px;
+}
+
+.form-section h2{
+    margin-bottom:20px;
+}
+
+.volunteer-form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.volunteer-form input,
+.volunteer-form select{
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#e5e7eb;
+    font-size:14px;
+    outline:none;
+    box-shadow:0 3px 6px rgba(0,0,0,0.08);
+}
+
+.submit-btn{
+    width:250px;
+    margin:20px auto 0;
+    padding:12px;
+    background:#1e3a8a;
+    color:white;
+    border:none;
+    border-radius:8px;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 4px 10px rgba(0,0,0,0.15);
+    font-size: 20px;
+}
+
+.note-text{
+    text-align:center;
+    margin-top:20px;
+    color:#6b7280;
+    font-size:19px;
+}
+ /* ================= FOOTER ================= */
+   /* footer */
+  footer {
+            background-color:#DBDEE3;
+            padding: 70px 0;
+            text-align: center;
+            margin-top: 60px;
+        }
+
+        /* Top Links */
+        .footer-links {
+            display: flex;
+            justify-content: space-around;
+            width: 1200px;
+            margin: 0 auto 30px;
+            font-size: 18px;
+            color: #5f6c7b;
+        }
+
+        .footer-links a {
+            text-decoration: none;
+            color: #5f6c7b;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: #000;
+        }
+
+        /* Social Icons */
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 25px;
+            margin-left: 70px;
+        }
+
+        .social-icons a {
+            width: 35px;
+            height: 35px;
+            /* border: 1px solid #5f6c7b; */
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #5f6c7b;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .social-icons a:hover {
+            background-color: #5f6c7b;
+            color: #fff;
+        }
+
+        /* Copyright */
+        .copyright {
+            font-size: 18px;
+            color: #5f6c7b;
+             margin-left: 100px;
+        }
+        .logo{
+            text-decoration: none;
+        }
+        /* =====================================
+   RESPONSIVE DESIGN - VOLUNTEER PAGE
+===================================== */
+
+/* ----------- Tablets (1024px) ----------- */
+@media (max-width: 1024px) {
+
+  .hero,
+  .intro,
+  .volunteer-img,
+  .help-section,
+  .form-section {
+    margin: 30px 30px;
+  }
+
+  .hero img {
+    height: 450px;
+  }
+
+  .footer-links {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .social-icons,
+  .copyright {
+    margin-left: 0;
+  }
+}
+
+
+/* ----------- Mobile (768px) ----------- */
+@media (max-width: 768px) {
+
+  /* NAVBAR */
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .menu {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .menu a {
+    font-size: 16px;
+  }
+
+  .donate-new {
+    font-size: 16px;
+    padding: 8px 20px;
+  }
+
+  /* HERO */
+  .hero {
+    margin: 20px;
+  }
+
+  .hero img {
+    height: 250px;
+  }
+
+  .hero-content h1 {
+    font-size: 24px;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  /* INTRO */
+  .intro {
+    margin: 20px;
+  }
+
+  .intro h2 {
+    font-size: 20px;
+  }
+
+  .intro p {
+    font-size: 14px;
+  }
+
+  /* IMAGE */
+  .volunteer-img {
+    margin: 20px;
+  }
+
+  /* HELP SECTION */
+  .help-section {
+    margin: 20px;
+  }
+
+  .help-cards {
+    flex-direction: column;
+  }
+
+  .help-card {
+    width: 100%;
+  }
+
+  /* FORM */
+  .form-section {
+    margin: 20px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .note-text {
+    font-size: 14px;
+  }
+
+  /* FOOTER */
+  .footer-links {
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+  }
+
+  .copyright {
+    font-size: 14px;
+  }
+
+}
+
+
+/* ----------- Small Mobile (480px) ----------- */
+@media (max-width: 480px) {
+
+  .logo span {
+    font-size: 16px;
+  }
+
+  .hero img {
+    height: 200px;
+  }
+
+  .intro h2,
+  .help-section h2,
+  .form-section h2 {
+    font-size: 18px;
+  }
+
+  .help-card {
+    font-size: 14px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="navbar">
+  <!-- LOGO -->
+  <!-- LOGO -->
+<a href="main.html" class="logo">
+  <img src="Vector - 0 (2).png" alt="HopeHands Logo" class="logo-img">
+  <span>HopeHands Foundation</span>
+</a>
+
+
+
+  <!-- MENU -->
+  <nav class="menu">
+    <a href="main.html">Home</a>
+    <a href="about us.html">About Us</a>
+    <a href="causes.html">Causes</a>
+    <a href="Donate.html">Donate</a>
+    <a href="contact.html">Contact</a>
+    <a href="Donate.html"><button class="donate-new">Donate Now</button></a>
+  </nav>
+</header>
+
+
+<!-- ================= HERO SECTION ================= -->
+<div class="hero">
+    <img src="1.png" alt="Volunteer Image">
+    <div class="hero-content">
+        <!-- <h1>Be the Change. Become a Volunteer.</h1>
+        <p>Your time, skills, and compassion can bring hope to lives that need support.</p>
+        <a href="#" class="join-btn">Join as a Volunteer</a> -->
+    </div>
+</div>
+
+<!-- ================= INTRO SECTION ================= -->
+<div class="intro">
+    <h2>Volunteer Program Introduction</h2>
+    <p>
+        At HopeHands Foundation, volunteers are the heart of everything we do. Whether you have time, skills, 
+        or simply a kind heart, your contribution can help us reach more lives and create lasting impact.
+    </p>
+</div>
+
+<!-- ================= VOLUNTEER IMAGE ================= -->
+<div class="volunteer-img">
+    <img src="2.png" alt="Volunteers">
+</div>
+<!-- ================= WAYS YOU CAN HELP ================= -->
+<div class="help-section">
+    <h2>Ways You Can Help</h2>
+
+    <div class="help-cards">
+        <div class="help-card card1">Education Support</div>
+        <div class="help-card card2">Medical Assistance</div>
+        <div class="help-card card3">Food Distribution</div>
+        <div class="help-card card4">Event Coordination</div>
+        <div class="help-card card5">Online / Remote Volunteering</div>
+    </div>
+</div>
+
+<!-- ================= VOLUNTEER FORM ================= -->
+<div class="form-section">
+    <h2>Join Our Volunteer Community</h2>
+
+    <form class="volunteer-form">
+    <input type="text" id="name" placeholder="Full Name" required>
+    <input type="email" id="email" placeholder="Email Address" required>
+    <input type="tel" id="phone" placeholder="Phone Number" required>
+
+        <select required>
+            <option value="">Area of Interest</option>
+            <option>Education Support</option>
+            <option>Medical Assistance</option>
+            <option>Food Distribution</option>
+            <option>Event Coordination</option>
+            <option>Online Volunteering</option>
+        </select>
+
+        <select required>
+            <option value="">Availability</option>
+            <option>Weekdays</option>
+            <option>Weekends</option>
+            <option>Flexible</option>
+        </select>
+
+        <button type="submit" class="submit-btn">Become a Volunteer</button>
+    </form>
+
+    <div class="note-text">
+        We respect your time and privacy. Our team will contact you soon.
+    </div>
+</div>
+
+</body>
+<footer>
+
+    <!-- Navigation Links -->
+    <div class="footer-links">
+        <a href="#">About Us</a>
+        <a href="#">Our Programs</a>
+        <a href="#">Volunteer</a>
+        <a href="#">Donate</a>
+        <a href="#">Contact</a>
+    </div>
+
+    <!-- Social Icons -->
+    <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+    </div>
+
+    <!-- Copyright -->
+    <div class="copyright">
+        © 2024 HopeHands Foundation. All rights reserved.
+    </div>
+
+</footer>
+<script>
+const form = document.querySelector(".volunteer-form");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const phone = document.getElementById("phone").value;
+
+    const resultBox = document.createElement("div");
+    resultBox.innerHTML = `
+        <h3>Volunteer Details Submitted</h3>
+        <p><b>Name:</b> ${name}</p>
+        <p><b>Email:</b> ${email}</p>
+        <p><b>Phone:</b> ${phone}</p>
+    `;
+    resultBox.style.marginTop = "20px";
+    resultBox.style.padding = "15px";
+    resultBox.style.background = "#f3f4f6";
+    resultBox.style.borderRadius = "10px";
+
+    document.querySelector(".form-section").appendChild(resultBox);
+});
+</script>
+
+
+</html>
